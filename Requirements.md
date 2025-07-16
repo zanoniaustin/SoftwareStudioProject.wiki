@@ -46,6 +46,7 @@ This view is the user's private, persistent collection, accessible only when log
     * Set & Number
     * **Quantity:** The user must be able to specify and edit the quantity of each card they own.
     * The user's own uploaded photo of the card (if added via the identification feature).
+    * If no personal photo has been uploaded for a card, an "Add Photo" button should be visible, which directs the user to the Card Identification view to upload an image for that specific card.
 * **Collection Management:** Users must be able to edit the **quantity** of a card or **remove** it from their collection entirely.
 
 ### 3. General UI/UX Principles
@@ -57,3 +58,4 @@ This view is the user's private, persistent collection, accessible only when log
 ### 4. Future "Stretch" Goals (Out of Scope for Initial Version)
 To showcase future potential, keep the following feature in mind for later implementation:
 * **PSA Grade Analysis:** After a card is identified, analyze the user's uploaded photo to provide a speculative condition assessment or PSA grade estimate. This grade could be stored as an attribute within the user's collection.
+* **Community & Social Features:** Expand the site into a social platform where users can opt-in to make their collections public for others to view. This could be expanded to include a direct messaging system between users or a public forum/board for community discussion and trading.
