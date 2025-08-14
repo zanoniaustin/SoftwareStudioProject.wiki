@@ -4,6 +4,7 @@ Things to do:
 > And again red box error message with details of password requirements, and disable register button
 * Username minimum of 4 characters with no special characters, only numeric and alpha
 * Password hashing
+> Will need to be done in the server side
 * Initial will be storing username and hashed passwords in just local doc file
 * Fix Logout functionality to return you to home page
 * Update login to confirm from file/database on valid login (currently just hard coded) - DONE locally
